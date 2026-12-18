@@ -1,0 +1,6 @@
+{
+  "name": "Nile Grand Hotel — AI Hotel Booking System",
+  "description": "Intelligent five-star hotel reservation platform powered by an AI Concierge Agent and Firebase Firestore for live room availability, instant bookings, and reservation management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

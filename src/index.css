@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas: #f8f7f4;
+    --surface: #ffffff;
+    --surface-muted: #f1f0ec;
+    --border-hairline: #e5e3dc;
+    --ink-primary: #17191c;
+    --ink-secondary: #5a606a;
+    --accent: #0f5257;
+    --accent-hover: #0b3f43;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink-primary);
+  }
+
+  html[lang='en'] {
+    font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-editorial {
+    font-family: 'Amiri', 'Playfair Display', Georgia, serif;
+  }
+
+  html[lang='en'] .font-editorial {
+    font-family: 'Playfair Display', 'Amiri', Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
